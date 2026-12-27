@@ -18,7 +18,7 @@
   "max_seq_len": 2048,
   "tie_word_embeddings": true,
   "initializer_range": 0.02,
-  "batch_size": 4,
+  "batch_size": 16,
   "gradient_accumulation_steps": 1,
   "max_iters": 1000,
   "eval_interval": 100,
